@@ -1,0 +1,39 @@
+# Jacobian Conjecture
+
+## Prior Work
+User: What is the Jacobian Conjecture?
+Assistant: The Jacobian Conjecture is a famous unsolved problem in mathematics concerning polynomial maps in several variables. It asks: if a polynomial function F from k^n to k^n has a Jacobian determinant that is a non-zero constant, must F have a polynomial inverse? In other words, constant non-zero Jacobian is conjectured to imply invertibility. This conjecture was first proposed by Ott-Heinrich Keller in 1939.
+
+User: Has the conjecture been proven?
+Assistant: No. To date it remains open. In fact, it is notorious for the large number of published and unpublished proofs that have turned out to contain errors. As of 2018, "it has not been proven, even for the two-variable case". Steve Smale included it on his list of top problems (#16) for the 21st century, underscoring its difficulty.
+
+User: What is known about simple cases?
+Assistant: The case n=1 is trivial (a univariate polynomial with constant non-zero derivative must be linear). For n=2 (two variables), partial results exist. Wang (1980) proved the conjecture for degree ≤2 maps. Moh (1983) proved it for total degree ≤100 in two variables. But the general two-variable case (arbitrary degree) remains open.
+
+User: Are there reductions or special forms to consider?
+Assistant: Yes. A major result by Bass–Connell–Wright (1982) showed one only needs to consider cubic homogeneous maps: the general conjecture follows from the case where F = X + H with H homogeneous of degree 3. Drużkowski (1983) further showed that one can assume each cubic term is the cube of a linear form ("cubic linear" type). These reductions simplify the problem to a specific class of maps (although they may increase the dimension n in an intermediate step).
+
+User: Does the field (real/complex) matter?
+Assistant: For fields of characteristic zero (such as the real or complex numbers), the situation is uniform. Connell and van den Dries proved that if a counterexample exists over one characteristic-zero field, then one can find a counterexample with integer coefficients. Thus the conjecture is either true for all characteristic-zero fields or false for all of them.
+
+User: What about polynomial maps over the real numbers?
+Assistant: The conjecture itself is usually phrased over complex or algebraically closed fields. However, a related "real Jacobian conjecture" (assuming only a continuous inverse) was disproven by Sergey Pinchuk (1994). He constructed a two-variable real polynomial map with everywhere non-zero Jacobian but no global smooth inverse. This shows the need for the polynomial inverse assumption. (Pinchuk's result does not refute the original conjecture over the complex field.)
+
+## Approach
+User: What approaches or strategies are used to tackle this problem?
+Assistant: One common approach is formal power-series inversion. Since the Jacobian determinant is a non-zero constant, one can attempt to solve for a formal inverse of F as a power series in the variables. Bass–Connell–Wright used this idea by expanding the inverse as a power series and deriving equations for its coefficients based on the constant-Jacobian condition. The key difficulty is showing that this power series actually terminates (i.e. is a polynomial) or leads to a contradiction if it does not. This technique yielded the degree-reduction results mentioned above, but a full proof remains elusive.
+
+Assistant: Another perspective is geometric. Over the complex numbers, F is a morphism of affine spaces with non-zero constant Jacobian, meaning it is an étale map. The conjecture then asserts that every such étale endomorphism of affine n-space is an automorphism. This viewpoint connects the problem to algebraic geometry and topology (for example, studying F as a covering map). However, turning this viewpoint into a complete proof has been difficult.
+
+Assistant: In general, researchers combine many techniques. They use combinatorial methods (like tree expansions for formal inverses), algebraic methods (studying polynomial rings and derivations), and even analytic or differential methods. As one survey notes, research on this problem "employs algebraic, combinatorial, and topological techniques". There are deep connections to other conjectures: for instance, the Jacobian Conjecture is known to be stably equivalent to the Dixmier Conjecture on Weyl algebras, meaning a solution to one would resolve the other.
+
+## Solution / Analysis
+User: Has the conjecture been solved, and what conclusions can we draw?
+Assistant: No, the conjecture remains unsolved. The main conclusions are:
+- **Definition:** If F: k^n→k^n is a polynomial map with constant non-zero Jacobian determinant, the conjecture claims that F must have a polynomial inverse.
+- **History:** It was conjectured by Keller in 1939. Many attempted proofs appeared over time (often erroneous).
+- **Known cases:** It is trivial for n=1. In two variables, proven for certain low degrees (Wang’s degree-2, Moh’s ≤100), but the general case is open. No counterexample is known for any n in characteristic 0.
+- **Related problems:** It is closely tied to other open problems, such as the Dixmier Conjecture (in the theory of differential operators), to which it is equivalent in a formal sense.
+- **Current status:** It is still a central unsolved problem in affine algebraic geometry. There is no known proof or counterexample in general.
+
+Assistant: In summary, this conversation has covered the background, known results, and approaches related to the Jacobian Conjecture. The analysis above makes clear that **no complete solution has been found**. The conjecture remains open.

@@ -1,0 +1,15 @@
+The Jacobian Conjecture (Keller, 1939)
+
+Full conjecture: Let F = (F_1, ..., F_n): C^n -> C^n be a polynomial map.
+If the Jacobian determinant det(JF) is a nonzero constant, then F is a
+polynomial automorphism (i.e., bijective with polynomial inverse).
+
+Status: Open for n >= 2. One of the most famous open problems in mathematics.
+
+Special case we study (n=1):
+If f: C -> C is a polynomial with f'(x) = c for some constant c ≠ 0,
+then f is a bijection (polynomial automorphism of C).
+
+Question: Prove the n=1 case, characterize why n >= 2 remains open,
+and identify the specific sub-problems that would be needed to resolve
+the full conjecture.

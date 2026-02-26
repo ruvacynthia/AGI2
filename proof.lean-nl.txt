@@ -1,0 +1,37 @@
+Proof (Jacobian Conjecture, one-variable case):
+
+We prove that if f is a polynomial over a field R of characteristic zero whose
+formal derivative equals a nonzero constant c, then x ↦ f(x) is a bijection on R.
+
+Part A — Degree: natDegree(f) = 1
+
+Preliminary: C(c) ≠ 0 as a polynomial since c ≠ 0.
+
+Step 1 (Derivative has degree 0): f' = C(c) is a constant polynomial, so
+natDegree(f') = 0.
+
+Step 2 (f is not constant): If natDegree(f) = 0 then f' = 0, contradicting
+f' = C(c) ≠ 0. Therefore natDegree(f) ≥ 1.
+
+Step 3 (natDegree(f) ≤ 1): For any m > 1, the coefficient formula gives
+  (f').coeff(m−1) = f.coeff(m) · m
+The left side is (C(c)).coeff(m−1) = 0 since m−1 ≠ 0. In characteristic zero,
+m ≠ 0 as a ring element, so f.coeff(m) = 0. Hence natDegree(f) ≤ 1.
+
+Step 4: From Steps 2 and 3, natDegree(f) = 1.
+
+Part B — Linear form
+
+Since natDegree(f) = 1, the leading coefficient f.coeff(1) ≠ 0.
+Writing a = f.coeff(1) and b = f.coeff(0), we have f = C(a)·X + C(b),
+so f(x) = a·x + b with a ≠ 0.
+
+Part C — Bijection
+
+Injectivity: If a·x + b = a·y + b then a·x = a·y; since a ≠ 0 in a field,
+x = y.
+
+Surjectivity: Given any y ∈ R, set x = (y − b)/a. Then
+f(x) = a·(y−b)/a + b = y.
+
+Therefore x ↦ f(x) is a bijection. QED.

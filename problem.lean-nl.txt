@@ -1,0 +1,19 @@
+Theorem (Jacobian Conjecture, one-variable case):
+
+Let R be a field of characteristic zero — a field in which every positive integer,
+viewed as a ring element, is nonzero. Examples: ℚ, ℝ, ℂ.
+
+Let f be a polynomial with coefficients in R.
+Let c be a nonzero element of R.
+
+Hypothesis: The formal (algebraic) derivative of f equals the constant polynomial
+C(c) — that is, f'(x) = c for all x, as polynomials over R.
+
+Conclusion: The evaluation map x ↦ f(x) is a bijection on R.
+
+That is, f is a polynomial automorphism of the affine line over R:
+  - Injective: f(x) = f(y) implies x = y
+  - Surjective: for every y ∈ R there exists x ∈ R with f(x) = y
+
+Equivalently: f(x) = ax + b for some a, b ∈ R with a ≠ 0,
+and this linear polynomial is a bijection with inverse x ↦ (x − b)/a.
